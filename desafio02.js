@@ -1,7 +1,6 @@
 function totalDeVitoriasDerrotas(vitorias, derrotas) {
 
-       let total = vitorias - derrotas    
-       return total
+       return vitorias - derrotas    
 }
 
 let saldoVitorias = totalDeVitoriasDerrotas(105, 4)
