@@ -1,4 +1,4 @@
-# Classificador de Nível de Herói (Desafio 2 - DIO)
+# Calculadora de Partidas Ranqueadas
 
 Projeto desenvolvido como parte do desafio de lógica de programação da DIO. O objetivo é calcular o saldo de vitórias de um herói e classificá-lo em um nível com base nesse saldo.
 
